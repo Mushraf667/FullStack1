@@ -4,12 +4,17 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
 
 @Entity
-public class StudentEntity{
-    @Id 
+public class StudentEntity {
+
+    @Id
     private int id;
+
     private String name;
     private String department;
     private int age;
+
+    public StudentEntity() {
+    }
 
     public int getId() {
         return id;
@@ -42,5 +47,4 @@ public class StudentEntity{
     public void setAge(int age) {
         this.age = age;
     }
-    
 }
